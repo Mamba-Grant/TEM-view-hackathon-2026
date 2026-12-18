@@ -19,12 +19,6 @@ simulating haadf (1000)
 == focal: 400 train / 100 test simulations (0 failed featurization)
  Training neural network. Epochs trained: 84
 Neural network successfully converged after 84 epochs.
-C:\Users\mamba\Documents\GitHub\TEM-view-hackathon-2026\.venv\Lib\site-packages\nflows\transforms\lu.py:80: UserWarning: torch.triangular_solve is deprecated in favor of torch.linalg.solve_triangularand will be removed in a future PyTorch release.
-torch.linalg.solve_triangular has its arguments reversed and does not return a copy of one of the inputs.
-X = torch.triangular_solve(B, A).solution
-should be replaced with
-X = torch.linalg.solve_triangular(A, B). (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\BatchLinearAlgebra.cpp:2265.)
-  outputs, _ = torch.triangular_solve(
   field      held-out score  cover68   (cover68 should be near 0.68)
   CsUnc                77.7     0.82
   Cc                   26.3     0.66
@@ -37,9 +31,6 @@ X = torch.linalg.solve_triangular(A, B). (Triggered internally at C:\actions-run
   convTEM    -> 0.096465   (posterior median 0.093069, std 0.0323)
 
 == diff: 900 train / 100 test simulations (0 failed featurization)
-C:\Users\mamba\Documents\GitHub\TEM-view-hackathon-2026\.venv\Lib\site-packages\sbi\inference\trainers\npe\npe_base.py:266: UserWarning: Data has extreme outliers in dimension(s) [7423, 18942, 18943] (beyond 10.0x IQR from quartiles). This may cause precision loss during z-scoring, 
-where distinct values become indistinguishable. Consider removing outliers from your data or setting `z_score_x='none'` (though this may affect training).
-  warn_if_invalid_for_zscoring(x)
  Training neural network. Epochs trained: 63
 Neural network successfully converged after 63 epochs.
   field      held-out score  cover68   (cover68 should be near 0.68)
@@ -62,9 +53,6 @@ Neural network successfully converged after 53 epochs.
   scanShear  -> -2.4091   (posterior median -2.3696, std 0.336)
 
 == haadf_polar: 897 train / 100 test simulations (3 failed featurization)
-C:\Users\mamba\Documents\GitHub\TEM-view-hackathon-2026\.venv\Lib\site-packages\sbi\inference\trainers\npe\npe_base.py:266: UserWarning: Data has extreme outliers in dimension(s) [62, 63, 127, 959, 1023, 1087, 1151, 1215, 4031, 4095] (beyond 10.0x IQR from quartiles). This may cause
- precision loss during z-scoring, where distinct values become indistinguishable. Consider removing outliers from your data or setting `z_score_x='none'` (though this may affect training).
-  warn_if_invalid_for_zscoring(x)
  Training neural network. Epochs trained: 71
 Neural network successfully converged after 71 epochs.
   field      held-out score  cover68   (cover68 should be near 0.68)
