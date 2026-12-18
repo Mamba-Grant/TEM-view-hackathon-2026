@@ -1,0 +1,9 @@
+/home/mamba/Documents/TEM-view-hackathon-2026/.devenv/bootstrap/bootstrapLib.nix
+/home/mamba/Documents/TEM-view-hackathon-2026/.devenv/bootstrap/default.nix
+/home/mamba/Documents/TEM-view-hackathon-2026/.devenv/bootstrap/resolve-lock.nix
+/home/mamba/Documents/TEM-view-hackathon-2026/devenv.local.nix
+/home/mamba/Documents/TEM-view-hackathon-2026/devenv.lock
+/home/mamba/Documents/TEM-view-hackathon-2026/devenv.nix
+/home/mamba/Documents/TEM-view-hackathon-2026/devenv.yaml
+/home/mamba/.config/nixpkgs/overlays
+/home/mamba/.config/nixpkgs/overlays.nix
