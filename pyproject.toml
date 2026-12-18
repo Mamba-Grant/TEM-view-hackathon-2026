@@ -9,7 +9,10 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
     "sbi>=0.28.0",
+    "scikit-image>=0.26.0",
+    "scipy>=1.18.1",
     "torch>=2.16.0",
 ]
 
